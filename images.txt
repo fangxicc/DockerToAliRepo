@@ -1,1 +1,1 @@
-pytorch/pytorch:2.9.1-cuda12.8-cudnn9-runtime
+nginx:1.30.8
