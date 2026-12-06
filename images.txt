@@ -1,3 +1,1 @@
-victoriametrics/victoria-logs:v1.55.0
-grafana/alloy:v1.22.0
-quay.io/prometheus-operator/prometheus-config-reloader:v0.94.2
+docker.io/victoriametrics/vmauth:v1.157.0
