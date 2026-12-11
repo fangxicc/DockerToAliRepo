@@ -1,1 +1,1 @@
-lmsysorg/sglang:qwen4
+quay.io/ascend/vllm-ascend:glm-5.3-flash
