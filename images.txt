@@ -1,1 +1,1 @@
-quay.io/ascend/vllm-ascend:glm-5.3-flash
+quay.io/ascend/vllm-ascend:v0.34.0rc1
