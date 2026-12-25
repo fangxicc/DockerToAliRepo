@@ -1,1 +1,1 @@
---platform=linux/arm64 m.daocloud.io/quay.io/ascend/vllm-ascend:v0.34.0rc1
+quay.io/ascend/vllm-ascend:v0.30.0.post2-310p
