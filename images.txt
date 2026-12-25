@@ -1,1 +1,1 @@
-quay.io/ascend/vllm-ascend:v0.30.0.post2-310p
+--platform=linux/arm64 quay.io/ascend/vllm-ascend:v0.30.0.post2-310p
